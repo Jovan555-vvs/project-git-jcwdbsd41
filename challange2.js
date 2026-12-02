@@ -1,1 +1,1 @@
-console.log ('Hello, Saya siswa purwadhika!');
+console.log('Hello, Saya siswa purwadhika!');
